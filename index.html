@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raju Yedugiri | Full Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#fdf9f2;--card:#fff;--ink:#173d35;--soft:#4f665f;--accent:#b8442a;--mint:#dcefe4}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+  a{color:var(--accent)}
+  a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2}
+  header{background:var(--mint);padding:72px max(22px,calc(50% - 430px)) 80px;border-radius:0 0 48px 48px}
+  header>*{animation:in .8s ease both}
+  @keyframes in{from{opacity:0;transform:translateX(-30px)}}
+  h1{font-size:clamp(2.8rem,11vw,5rem);border-bottom:6px solid var(--accent);display:inline-block;padding-bottom:8px}
+  .role{font-size:1.25rem;font-weight:700;margin:18px 0 8px}
+  p{color:var(--soft)}
+  .summary{max-width:620px}
+  nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--mint);display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;padding:12px}
+  nav a{text-decoration:none;color:var(--ink);font-weight:500}
+  section{max-width:900px;margin:auto;padding:52px 22px 0;scroll-margin-top:60px}
+  h2{font-size:2rem;margin-bottom:22px}
+  h2::before{content:"";display:inline-block;width:32px;height:5px;background:var(--accent);vertical-align:middle;margin-right:12px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .box{background:var(--card);border:2px solid var(--ink);border-radius:4px 24px 4px 24px;padding:24px;box-shadow:6px 6px 0 var(--mint);transition:transform .2s,box-shadow .2s}
+  .box:hover{transform:translate(-3px,-3px);box-shadow:10px 10px 0 var(--mint)}
+  .tags{font-size:.9rem;font-weight:700;color:var(--accent);margin-top:10px}
+  .btn{display:inline-block;margin:22px 10px 0 0;padding:10px 24px;border-radius:30px;border:2px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none}
+  .btn.alt{background:transparent;color:var(--ink)}
+  .box .btn{margin-top:14px;padding:5px 18px}
+  .skills{display:flex;flex-wrap:wrap;gap:16px;list-style:none}
+  .skills li{width:88px;height:88px;display:grid;place-items:center;background:var(--card);border-radius:50%;border:2px solid var(--mint);transition:transform .25s}
+  .skills li:hover{transform:translateY(-8px) rotate(8deg)}
+  .skills img{width:46px;height:46px}
+  footer{text-align:center;padding:48px 20px 28px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Raju Yedugiri</h1>
+  <p class="role">Aspiring Full Stack Developer</p>
+  <p class="summary">Computer Science and Engineering graduate with a foundation in Python, Django, React, JavaScript and MySQL. I have built projects in web development, natural language processing and computer vision. I am looking for an entry-level role where I can grow as a developer and contribute to real products.</p>
+  <a class="btn" href="resume.pdf" target="_blank" rel="noopener">My Resume</a>
+  <a class="btn alt" href="#contact">Contact me</a>
+</header>
+
+<nav>
+  <a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I am a Computer Science graduate training as a Python full stack developer. I like learning by building. I am open to fresher and internship opportunities.</p>
+</section>
+
+<section id="education">
+  <h2>Education and training</h2>
+  <div class="grid">
+    <div class="box"><h3>Python Full Stack Developer course</h3><p>Trainee, VCube Institute, Hyderabad</p><p class="tags">Currently learning</p></div>
+    <div class="box"><h3>B.Tech, Computer Science and Engineering</h3><p>Vaagdevi Engineering College, Bollikunta, Warangal, Telangana</p><p class="tags">Completed 2025</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My projects</h2>
+  <div class="grid">
+    <article class="box">
+      <h3>Apartment Maintenance Complaint System</h3>
+      <p>Residents raise complaints, admins assign them to staff, and residents give feedback after they are resolved.</p>
+      <p class="tags">React, Django, MySQL</p>
+      <a class="btn alt" href="https://github.com/rajuyedugiri/apartment-complaint-system" target="_blank" rel="noopener">View code</a>
+    </article>
+    <article class="box">
+      <h3>Airline Reviews Classification</h3>
+      <p>Classified 23,000+ Kaggle airline reviews using NLP, with 92% accuracy from Random Forest.</p>
+      <p class="tags">Python, NLP, machine learning</p>
+      <a class="btn alt" href="https://github.com/rajuyedugiri/airline-reviews-classification" target="_blank" rel="noopener">View code</a>
+    </article>
+    <article class="box">
+      <h3>FireGuardian</h3>
+      <p>Detects wildfire smoke with 90%+ accuracy.</p>
+      <p class="tags">Python, YOLOv8</p>
+      <a class="btn alt" href="https://github.com/rajuyedugiri/fireguardian" target="_blank" rel="noopener">View code</a>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>My skills</h2>
+  <ul class="skills" id="skillList"></ul>
+</section>
+
+<section id="certificates">
+  <h2>Certificates</h2>
+  <div class="grid" id="certList"></div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <!-- Replace these three links with yours -->
+  <a class="btn alt" href="mailto:rajuyedugiri@gmail.com">Gmail</a>
+  <a class="btn alt" href="https://www.linkedin.com/in/rajuyedugiri/" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="btn alt" href="https://github.com/rajuyedugiri" target="_blank" rel="noopener">GitHub</a>
+</section>
+
+<footer><p>© 2026 Raju Yedugiri · <a href="#">Back to top</a></p></footer>
+
+<script>
+  // ADD CERTIFICATES: one line each -> ["Title", "file name in certificates folder"]
+  const certificates = [
+    ["Google Startup", "certificate_google_startup.pdf"],
+    ["AI for Business Professionals", "certificate_HP.pdf"],
+    ["Fundamentals of CS", "cybesecurity_certificate_upgrade.pdf"],
+    ["NDLI", "NDLI_participate_certificate.pdf"]
+  ];
+  document.getElementById("certList").innerHTML = certificates.map(([title, file]) =>
+    `<div class="box"><h3>${title}</h3><a class="btn alt" href="certificates/${file}" target="_blank" rel="noopener">View certificate</a></div>`).join("");
+
+  const base = "https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/";
+  const skills = [["HTML5","html5/html5-original"],["CSS","css3/css3-original"],["JavaScript","javascript/javascript-original"],["React","react/react-original"],["Python","python/python-original"],["Django","django/django-plain"],["MySQL","mysql/mysql-original"],["Git","git/git-original"],["GitHub","github/github-original"],["VS Code","vscode/vscode-original"]];
+  document.getElementById("skillList").innerHTML = skills.map(([name, path]) =>
+    `<li title="${name}"><img src="${base}${path}.svg" alt="${name}"></li>`).join("");
+</script>
+</body>
+</html>
